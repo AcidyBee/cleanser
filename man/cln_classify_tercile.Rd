@@ -14,7 +14,7 @@ cln_classify_tercile(x, labels = c("low", "medium", "high"), na.rm = TRUE)
     \code{labels = FALSE}, simple integer codes are returned instead of
     a factor.}
 
-\item{na.rm}{logical; if true, any \code{\link{NA}} and \code{NaN}'s
+\item{na.rm}{logical; if true, any \code{\link{NA}} and \code{NaN} values
     are removed from \code{x} before the quantiles are computed.}
 }
 \value{
