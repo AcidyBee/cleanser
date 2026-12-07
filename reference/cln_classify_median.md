@@ -23,8 +23,8 @@ cln_classify_median(x, labels = c("low", "high"), na.rm = TRUE)
 
 - na.rm:
 
-  logical; if true, any [`NA`](https://rdrr.io/r/base/NA.html) and
-  `NaN`'s are removed from `x` before the quantiles are computed.
+  logical; if true, any [`NA`](https://rdrr.io/r/base/NA.html) and `NaN`
+  values are removed from `x` before the quantiles are computed.
 
 ## Value
 

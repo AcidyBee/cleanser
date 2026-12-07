@@ -23,8 +23,8 @@ cln_classify_quartile(x, labels = c("Q1", "Q2", "Q3", "Q4"), na.rm = TRUE)
 
 - na.rm:
 
-  logical; if true, any [`NA`](https://rdrr.io/r/base/NA.html) and
-  `NaN`'s are removed from `x` before the quantiles are computed.
+  logical; if true, any [`NA`](https://rdrr.io/r/base/NA.html) and `NaN`
+  values are removed from `x` before the quantiles are computed.
 
 ## Value
 
